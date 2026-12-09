@@ -3,11 +3,6 @@ Abstract
 
 Breast cancer is one of the leading causes of mortality, and early detection plays a crucial role in improving survival rates. This project applies deep learning models, particularly CNN and ResNet50, to classify mammographic images as benign or malignant. Advanced image preprocessing techniques, such as negative transformation, adaptive histogram equalization (AHE), and histogram of oriented gradients (HOG), were used to enhance tumor visibility. The ResNet50 model achieved the highest test accuracy of 97.84%, demonstrating strong generalization to unseen data, while the CNN model reached approximately 80% accuracy. The results indicate that negative image transformation enhances critical feature detection, leading to better classification performance.
 
-Team Members
-Luna Yang
-Namratha Bolar
-Sai Sruthi Avula
-Venkata Naga Sai Sri Vaishavi Appala
 
 Project Overview
 
